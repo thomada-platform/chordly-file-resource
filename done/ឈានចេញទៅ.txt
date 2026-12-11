@@ -1,0 +1,73 @@
+[Meta]
+languages: km, en
+key: Bm
+tempo: 143
+author: LIFE Band
+time: 4/4
+
+[Title]
+ឈានចេញទៅ
+Stepping Out
+
+[Intro]
+| [Bm] | [D] | [G] | [F#] x4
+
+[Verse 1]
+ឈានចេញទៅ[Bm] អស់ពីជំ[A]រៅចិត្ត
+Stepping out, off the edge of me
+ដើរទៅ[F#m]មុខជាមួយព្រះ[G]អង្គ
+Walking on the waves with You
+ខ្ញុំដឹងច្បាស់[Bm] ថាព្រះត្រាស់[A]ហៅខ្ញុំ
+I am sure, Lord You called me
+ហើយខ្ញុំចង់[F#m]នៅក្បែរព្រះ[G]អង្គ
+And I want to be with You
+ខ្ញុំមិនខ្លាច[D] ទោះស[A]មុទ្រកំណាច
+Not afraid, of the raping sea
+ពេលភ្នែក[Bm]ខ្ញុំមើលទៅក្តី[G]ពិត
+When my eyes are on the Truth
+ព្រះបន្ទូល[Bm] ទ្រង់[A]បង្រ្កាបទឹករ[F#m]លក [F#m]
+With a word, You still the stormy waves
+ហើយទ្រង់នាំខ្ញុំឆ្លង[Bm]ផុត [Bm]
+And You will bring me through
+
+[Chorus]
+[Bm]ព្រះគុណ [Bm]គ្រប់គ្រាន់ហើយដល់ខ្ញុំ
+Your grace is enough for me
+[G]ក្តីស្រលាញ់ [G]ផ្លាស់ជីវិតខ្ញុំ
+Your love changes everything
+[D]ទ្រង់បំ [D]ពេញខ្ញុំដោយអំណរ
+You Lord, fill my life with joy
+[A]ខ្ញុំនឹង [F#/A#]រាំសរសើរព្រះអង្គ (2x)
+I will dance and praise You Lord
+
+[Tag]
+[F#](រាំសរសើរព្រះអង្គ)
+(Dance and praise You Lord)
+
+[Instrumental]
+| [Bm] | [D] | [G] | [F#] x2
+
+[Verse 2]
+ឈានចេញទៅ[Bm] ទាំងខ្ញុំ[A]មិនស្គាល់ផ្លូវ
+Stepping out, as the path unfolds
+ដើរទៅ[F#m]ទាំងកាន់ព្រះហស្ត[G]ទ្រង់
+Walking hand in hand with You
+ខ្ញុំមិនច្បាស់[Bm] ថាស្អែក[A]មានអ្វីឡើយ
+I’m unsure, what tomorrow holds
+តែខ្ញុំ[F#m]ចង់នៅជាមួយ[G]ទ្រង់
+But I want to stay with You
+ខ្ញុំលែងខ្លាច[D] ភាពភ័យ[A]ខ្លាចក្នុងខ្ញុំ
+Not afraid, of the fear in me
+តែសូម[Bm]នៅ ជាប់នឹងក្តី[G]ពិត
+But I’m holding to the truth
+ទ្រង់ប្រាប់ថា[Bm] ទី[A]ណាដែលខ្ញុំចេញ[F#m]ទៅ [F#m]
+That You said, wherever I may go
+ទ្រង់នឹងទៅជា[Bm]មួយ [Bm]
+You will bring me through
+
+[Instrumental]
+| [Bm] | [D] | [G] | [F#] |
+
+[Ending]
+[A]រាំសរសើរ ព្រះ[Bm]អង្គ
+Dance and praise You Lord

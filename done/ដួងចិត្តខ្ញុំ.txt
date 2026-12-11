@@ -1,0 +1,74 @@
+[Meta]
+languages: km, en
+key: G
+tempo: 140
+author: LIFE Band
+time: 4/4
+
+[Title]
+ដួងចិត្តខ្ញុំ
+
+[Intro]
+| [Em] | [C] | [D] | [D] |
+
+[Intro 3]
+[Em]អ៊ូ អ៊ូហ៊ូ[C]ៗ! អ៊ូហ៊ូ[D]ៗ! អ៊ូហ៊ូ[D]ៗ! អ៊ូហ៊ូ!
+Oh.......................................
+[Em]អ៊ូ អ៊ូហ៊ូ[C]ៗ! អ៊ូហ៊ូ[D]ៗ! អ៊ូហ៊ូ[D]ៗ!
+Oh.....................................
+
+[Verse 1]
+[Em]ព្រះសង្គ្រោះ បាន[C]ប្រសូត្រហើយ
+The King of Heaven came to earth
+ឱ[D]បងប្អូនអើយ នៅ[G]ចាំដល់ណា?
+The Lord who chose a humble birth
+ទ្រង់[Em]ប្រសូត្រមកដោយ ឫ[C]ទ្ធិចេស្តា
+He lived to show God's awesome power
+ព្រះ[D]នាមអស្ចារ្យល្បី [G]សព្វទិសទី
+His death became His greatest hour
+
+[Verse 2]
+ថ្ងៃ[Em]នេះព្រះអង្គ គង់[C]ជាមួយយើង
+Emmanuel our God is hear
+ចូរ[D]លើកតំកើង ព្រះ[G]ធំមហិមា
+We choose today, Lord, to draw near
+ទ្រង់[Em]មកប្រោះលោះ ដោយ[C]ឬទ្ធិចេស្តា
+The King who died is strong to save
+តោះ[D]យើងគ្រប់គ្នា អប[G]អរព្រះអង្គ[G]
+So God we celebrate Your name
+
+[Chorus]
+ខ្ញុំបើកដួង[Em]ចិត្ត ទទួលព្រះ[Am]អង្គ
+So here's my heart, welcome in
+សូមទ្រង់យាង[D]គង់ ហើយធ្វើជា[G]ម្ចាស់
+King and Father, Lord and friend
+ខ្ញុំដើរតាម[Em]ទ្រង់ ស៊ូមិនបោះ[Am]បង់
+(So) choose the way, I'll pursue
+នឹងតាមព្រះ[C]អង្គ ជារៀងរ[D]ហូត [D]
+To be forever, Lord, with you Oh
+
+[Instrumental 1]
+| [Em] | [C] | [D] | [D] | x2
+
+[Instrumental 2]
+| [Em] | [Em] | [Am] | [Am] | x2
+
+[Bridge 1]
+ទោះមានឧប[Em]សគ្គ មានឧបសគ្គ មក[Em]រារាំងខ្ញុំ
+And when storms raging storms, when they come at me
+ព្រះធំឧ[Am]ត្តម ធំឧត្តម គង់[Am]នៅជាមួយ
+My mighty God might God He will be with me
+ឧបសគ្គប៉ុ[Em]ណ្ណា ធំប៉ុណ្ណា ក៏[Em]ខ្ញុំមិនព្រួយ
+No matter what storm may blow, I will stand my ground
+ព្រះគង់ជា[Am]មួយ គង់ជាមួយ នោះ[Am]យើងមានជ័យជំនះ (2x)
+God lives with me, lives with me, I'll have vic-to-ry
+
+[Bridge 2]
+ទោះមានឧប[Em]សគ្គ មានឧបសគ្គ មក[Em]រារាំងខ្ញុំ
+And when storms raging storms, when they come at me
+ព្រះធំឧ[Am]ត្តម ធំឧត្តម គង់[Am]នៅជាមួយ
+My mighty God might God He will be with me
+ឧបសគ្គប៉ុ[Em]ណ្ណា ធំប៉ុណ្ណា ក៏[Em]ខ្ញុំមិនព្រួយ
+No matter what storm may blow, I will stand my ground
+ព្រះគង់ជា[Am]មួយ គង់ជាមួយ នោះ[Am]យើងមានជ័យជំ[B]នះ
+God lives with me, lives with me, I'll have vic-to-ry

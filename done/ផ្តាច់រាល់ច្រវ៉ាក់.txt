@@ -1,0 +1,19 @@
+[Meta]
+languages: km, en
+key: A
+
+[Title]
+ផ្តាច់រាល់ច្រវ៉ាក់
+Break Every Chain
+
+[Verse]
+មានចេ[F#m]ស្តានៅ [D]ក្នុង ព្រះនាមព្រះ [A]យេស៊ូវ[E]
+There is power in the name of Jesus
+មានចេ[F#m]ស្តានៅ [D]ក្នុង ព្រះនាមព្រះ [A]យេស៊ូវ[E]
+There is power in the name of Jesus
+មានចេ[F#m]ស្តានៅ ក្នុ[D]ង ព្រះនាមព្រះ [A]យេស៊ូវ[E]
+There is power in the name of Jesus
+
+[Chorus]
+ផ្តាច់រាល់ច្រ[F#m]វ៉ាក់ ផ្តាច់រាល់ច្រ[D]វ៉ាក់ ផ្តាច់រាល់ច្រ[A]វ៉ាក់[E]
+To break every chain, break every chain, break every chain

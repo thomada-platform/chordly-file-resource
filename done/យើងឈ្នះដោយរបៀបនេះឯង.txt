@@ -1,0 +1,48 @@
+[Meta]
+languages: km, en
+key: C
+tempo: 130
+author: Hillsong Worship
+time: 4/4
+
+[Title]
+យើងឈ្នះដោយរបៀបនេះឯង
+This is how we overcome
+
+[Intro]
+| [F] | [G] [Am] |
+
+[Verse 1]
+[F] ទ្រង់បំ[G]ភ្លឺភាពង[Am]ងឹត
+Your light break through my night
+ទ្រង់[F]ស្តារអំណរឱ្យ[G]យើង [Am]
+Restored exceeding joy
+[F] ព្រះគុណ [G]ទ្រង់ស្រោចស្រពដូច[Am]ភ្លៀង
+Your grace fell like the rain
+ផ្លាស់[F]ទីហួតហែងឱ្យ[G]ស្រស់ [Am]
+And made this desert live
+
+[Chorus]
+ទ្រង់បំ[C]ផ្លាស់[F/A] [G]ការសោយសោកខ្ញុំជា[C]ក្តីរីក[Am]រាយ  [G]
+You have turned my mourning into dancing
+ទ្រង់បំ|[C]ផ្លាស់[F/A] [G]ទុក្ខព្រួខ្ញុំជាអំ[F]ណរ [G]
+You have turned my sorrow into joy
+
+[Verse 2]
+[F] ព្រះហស្ត [G]ទ្រង់លើកខ្ញុំ[Am]ឡើង
+Your hand lifted me up
+ខ្ញុំ[F]ឈរលើទីដ៏[G]ខ្ពស់ [Am]
+I stand on higher ground
+[F] ខ្ញុំសរ [G]សើរទ្រង់នៅក្នុង[Am]ចិត្ត
+Your praise rose in my heart
+ជ្រ[F]លងភ្នំចូលរួម[G]ច្រៀង [Am]
+And made this valley sing
+
+[Instrumental]
+| [F] | [G] [Am] |
+
+[Bridge]
+[F]យើងឈ្នះដោយរ[G]បៀបនេះ[Am]ឯង [F] [G][Am]
+This is how we overcome
+[F]យើងឈ្នះដោយរ[G]បៀបនេះ[Am]ឯង [F] [G][Am]
+This is how we overcome

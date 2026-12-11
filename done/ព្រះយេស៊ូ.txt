@@ -1,0 +1,39 @@
+[Meta]
+languages: km, en
+key: E
+
+[Title]
+ព្រះយេស៊ូ
+Jesus
+
+[Intro]
+| [C#m] [B/D#] | [E] | [C#m] [B/D#] | [E] :|| [E] |
+
+[Verse 1]
+ព្រះអង្គ[E]យាងមកលើលោ[A]កា
+To the earth You humbly came 
+ទ្រង់ជាក្ស[E]ត្រាទទួលបាប[B]ខ្ញុំ
+The King of kings to take my place
+លើឈើ[E]ឆ្កាងសុគតជួស[A]ខ្ញុំ
+On the cross You died for me
+ដោយព្រះលោ[E]ហិត ខ្ញុំ[B]មាន សេ[E]រី
+Shed your blood to set me free
+
+[Chorus]
+[C#m]ព្រះ[B/D#]យេ[E]ស៊ូ [C#m]ព្រះ[B/D#]យេ[E]ស៊ូ
+
+[Verse 2]
+ពេលខ្ញុំស[E]ម្លឹងមើលព្រះភ័ក្រ្ត[A]ទ្រង់
+When I look upon Your face
+ឃើញក្តីស្រ[E]ឡាញ់ហើយនិងព្រះ[B]គុណ
+All I see is love and grace
+ព្រលឹង[E]ខ្ញុំនឹងស្រែកច្រៀង[A]ថា
+The Name of Jesus Christ our King
+ព្រះនាមអ[E]ស្ចារ្យគឺម[B]ហាក្សត្រ[E]យើង
+Oh my soul will ever sing
+
+[Bridge]
+[E]ខ្ញុំបានជា[C#m]ខ្ញុំមានសេរី
+I am healed, My soul set free
+[A]ច្រវ៉ាក់ខ្ញុំផ្តាច់[B]ទ្រង់ស្រឡាញ់ខ្ញុំ
+My chains are gone, You love me Lord

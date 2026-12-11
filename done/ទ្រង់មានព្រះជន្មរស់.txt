@@ -1,0 +1,36 @@
+[Meta]
+languages: km, en
+key: E
+
+[Title]
+ទ្រង់មានព្រះជន្មរស់
+My Redeemer Lives
+
+[Intro]
+| [E] | [A] | [E] | [A] | x2
+
+[Verse 1]
+[E] ខ្ញុំដឹងទ្រង់[A]ដោះព្រលឹងខ្ញុំ[E] ឈាមទ្រង់ នៅ[A]គ្របបាំងបាបខ្ញុំ
+I know He rescued my soul, His blood covered my sin
+ខ្ញុំជឿ[E]ជាក់[A] ខ្ញុំជឿ[E]ជាក់[A]
+I believe, I belive
+[E] ទ្រង់ដោះខ្ញុំ[A]លែងឱ្យអាម៉ាស់[E] ក្នុងនាមទ្រង់[A]ខ្ញុំលែងឈឺចាប់
+My shame He’s taken away, my pain is healed in His name
+ខ្ញុំជឿ[E]ជាក់[A] ខ្ញុំជឿ[E]ជាក់[A]
+I believe, I believe
+
+[Pre Chorus]
+[B] ខ្ញុំលើកទង់ជ័យឡើង ហូ ហូ[A] ព្រោះព្រះអម្ចាស់[B]ខ្ញុំឈ្នះក្តីស្លាប់
+I’ll raise my banner, Cause my Lord had conquered the grave
+
+[Chorus]
+ទ្រង់មាន[E]ព្រះជន្មរ[A]ស់ ទ្រង់មាន[C#m]ព្រះជន្មរ[B]ស់
+My Redeemer lives, my Redeemer lives
+ទ្រង់មាន[E]ព្រះជន្ម[A]រស់ ទ្រង់មាន[C#m]ព្រះជន្មរ[B]ស់
+My Redeemer lives, my Redeemer lives
+
+[Bridge]
+[D] ទ្រង់ដោះបន្ទុកខ្ញុំ[A/C#] ខ្ញុំងើបជាមួយទ្រង់
+You lift my burdens, and I raise with You
+ខ្ញុំលោ[E/B]តរាំនៅលើ[F#m7]កំពូលភ្នំ ខ្ញុំ[E/G#]ឃើញរាជ្យទ្រង់មក[B]ដល់
+I’m dancing on this mountain top, To see your kingdom come

@@ -1,0 +1,40 @@
+[Meta]
+languages: km, en
+key: Db
+
+[Title]
+ខ្ញុំស្រែកថាហាលេលូយ៉ា
+Raise a Hallelujah
+
+[Intro]
+| [Db] . . . | [Ab]|
+
+[Verse 1]
+ខ្ញុំ[Db]ស្រែកថាហាលេលូយ៉ា នៅពី[Gb]មុខវត្តមានបច្ចាមិត្រខ្ញុំ
+I raise a hallelujah, in the presence of my enemies
+ខ្ញុំ[Bbm]ស្រែកថាហាលេលូយ៉ា [Ab]ស្រែកឱ្យឮជាងភាពមិនជឿ
+I raise a hallelujah, louder than the unbelief
+ខ្ញុំ[Db]ស្រែកថាហាលេលូយ៉ា ព្រោះ[Gb]អាវុធខ្ញុំជាបទចម្រៀង
+I raise a hallelujah, my weapon is a melody
+ខ្ញុំ[Bbm]ស្រែកថាហាលេលូយ៉ា [Ab]ស្ថានសួគ៏មកប្រយុទ្ធជួសខ្ញុំ
+I raise a hallelujah, heaven comes to fight for me
+
+[Chorus]
+[Gb]ខ្ញុំនឹងស្រែកច្រៀង ក្នុងចំ[Db]ណោមព្យុះដែលបក់បោក
+I'm gonna sing, in the middle of the storm
+[Bbm]ឱ្យមារបានឮស្នូរ សម្រែកនៃពា[Ab]ក្យសរសើរខ្ញុំហ៊ោរ
+Louder and louder, you're gonna hear my praises roar
+[Gb]ថាមានក្តីសង្ឃឹម [Db]ក្រោកឡើងជាថ្មី
+Up from the ashes, hope will arise
+[Bbm]ស្លាប់បានបរាជ័យ ព្រះអ[Ab]ង្គទ្រង់នៅរស់
+Death is defeated, the king is alive!
+
+[Bridge]
+[Db]ខ្ញុំនឹងស្រែកខ្លាំងឡើង (នៅពីមុខវត្តមានបច្ចាមិត្រខ្ញុំ)
+Sing a little louder (in the presence of my enemies)
+[Ab]ខ្ញុំនឹងស្រែកខ្លាំងឡើង (ស្រែកឱ្យឮជាងភាពមិនជឿ)
+Sing a little louder (louder than the unbelief)
+[Bbm]ខ្ញុំនឹងស្រែកខ្លាំងឡើង (ព្រោះអាវុធខ្ញុំជាបទចម្រៀង)
+Sing a little louder (my weapon is a melody)
+[Gb]ខ្ញុំនឹងស្រែកខ្លាំងឡើង (ស្ថានសួគ៏មកប្រយុទ្ធជួសខ្ញុំ)
+Sing a little louder (heaven comes to fight for me)
